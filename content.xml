@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>2026120515014332RPLX</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261205150143DQD19N</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Marbella, una ciudad entre el mar y la montaña</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Descubre su historia, cultura, naturaleza y lugares de interés</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Pedro Justo Longobardo </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto educativo sobre Marbella, una ciudad de la provincia de Málaga. Conoce su historia, sus monumentos, sus playas, su gastronomía y sus principales atractivos turísticos.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796479107920</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>dbc38d95-ad02-4a21-8b0b-117b3c524d56</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Marbella, una ciudad entre el mar y la montaña</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Marbella, una ciudad entre el mar y la montaña</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Marbella, una ciudad entre el mar y la montaña</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>dbc38d95-ad02-4a21-8b0b-117b3c524d56</odePageId>
+      <odeBlockId>block-mx6gbrjh-163ibaqhf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>dbc38d95-ad02-4a21-8b0b-117b3c524d56</odePageId>
+          <odeBlockId>block-mx6gbrjh-163ibaqhf</odeBlockId>
+          <odeIdeviceId>idevice-1796235647018-e28xui9ey</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡bienvenidos a marbella!</p>
+<p>marbella es una ciudad de la provincia de málaga, en andalucía. es conocida por sus playas, su buen clima y sus lugares turísticos.</p>
+<p>en este proyecto vamos a conocer su historia, sus monumentos, sus playas y su gastronomía.</p>
+<p>¡vamos a descubrir marbella!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796235647018-e28xui9ey","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡bienvenidos a marbella!</p>\n<p>marbella es una ciudad de la provincia de málaga, en andalucía. es conocida por sus playas, su buen clima y sus lugares turísticos.</p>\n<p>en este proyecto vamos a conocer su historia, sus monumentos, sus playas y su gastronomía.</p>\n<p>¡vamos a descubrir marbella!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6gfaq9-8txpwm00o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>introducción a marbella.</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>introducción a marbella.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6gfaq9-8txpwm00o</odePageId>
+      <odeBlockId>block-mx6gflym-8oo4y5tet</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gfaq9-8txpwm00o</odePageId>
+          <odeBlockId>block-mx6gflym-8oo4y5tet</odeBlockId>
+          <odeIdeviceId>idevice-1796235826413-wb3jndhfh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿dónde está marbella?<br />marbella es una ciudad que está en la provincia de málaga, en andalucía, al sur de españa.</p>
+<p>se encuentra junto al mar mediterráneo y tiene muchas playas y zonas de montaña. también es conocida por su buen clima y por recibir turistas de muchos lugares.</p>
+<p>¿cómo es marbella?<br />marbella es una ciudad con muchos lugares interesantes. tiene un casco antiguo con calles estrechas y casas blancas, pero también tiene zonas modernas, hoteles y puertos deportivos.</p>
+<p>una de sus zonas más conocidas es puerto banús, donde hay muchos barcos y tiendas.</p>
+<p>¿por qué es importante?<br />el turismo es una de las actividades más importantes de marbella. muchas personas visitan la ciudad para disfrutar de sus playas, su gastronomía y sus paisajes.</p>
+<p>además, marbella conserva parte de su historia y sus tradiciones, por lo que es un lugar interesante para conocer.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796235826413-wb3jndhfh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿dónde está marbella?<br />marbella es una ciudad que está en la provincia de málaga, en andalucía, al sur de españa.</p>\n<p>se encuentra junto al mar mediterráneo y tiene muchas playas y zonas de montaña. también es conocida por su buen clima y por recibir turistas de muchos lugares.</p>\n<p>¿cómo es marbella?<br />marbella es una ciudad con muchos lugares interesantes. tiene un casco antiguo con calles estrechas y casas blancas, pero también tiene zonas modernas, hoteles y puertos deportivos.</p>\n<p>una de sus zonas más conocidas es puerto banús, donde hay muchos barcos y tiendas.</p>\n<p>¿por qué es importante?<br />el turismo es una de las actividades más importantes de marbella. muchas personas visitan la ciudad para disfrutar de sus playas, su gastronomía y sus paisajes.</p>\n<p>además, marbella conserva parte de su historia y sus tradiciones, por lo que es un lugar interesante para conocer.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6ghq5v-wdgzpe44g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>historia de marbella</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>historia de marbella</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6ghq5v-wdgzpe44g</odePageId>
+      <odeBlockId>block-mx6ghsjj-8v5fhvq6n</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6ghq5v-wdgzpe44g</odePageId>
+          <odeBlockId>block-mx6ghsjj-8v5fhvq6n</odeBlockId>
+          <odeIdeviceId>idevice-1796235928254-8u3iso4l5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>los primeros habitantes<br />marbella tiene una historia muy antigua. hace muchos siglos, diferentes pueblos vivieron en esta zona por su cercanía al mar y sus tierras.</p>
+<p>durante la época romana, hubo asentamientos cerca de la actual ciudad. todavía se conservan restos de construcciones romanas en los alrededores.</p>
+<p>la época musulmana<br />en la edad media, marbella estuvo bajo el dominio musulmán. durante esta época se construyeron murallas y edificios para proteger la ciudad.</p>
+<p>algunos restos de esas murallas todavía se pueden ver en el casco antiguo.</p>
+<p>la llegada de los cristianos<br />en 1485, marbella pasó a formar parte de la corona de castilla. desde entonces, la ciudad fue cambiando poco a poco.</p>
+<p>marbella en la actualidad<br />durante el siglo xx, marbella empezó a crecer mucho gracias al turismo. sus playas, su clima y sus paisajes atrajeron a visitantes de muchos países.</p>
+<p>hoy en día, marbella es una ciudad conocida internacionalmente, pero también conserva parte de su historia y sus tradiciones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796235928254-8u3iso4l5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>los primeros habitantes<br />marbella tiene una historia muy antigua. hace muchos siglos, diferentes pueblos vivieron en esta zona por su cercanía al mar y sus tierras.</p>\n<p>durante la época romana, hubo asentamientos cerca de la actual ciudad. todavía se conservan restos de construcciones romanas en los alrededores.</p>\n<p>la época musulmana<br />en la edad media, marbella estuvo bajo el dominio musulmán. durante esta época se construyeron murallas y edificios para proteger la ciudad.</p>\n<p>algunos restos de esas murallas todavía se pueden ver en el casco antiguo.</p>\n<p>la llegada de los cristianos<br />en 1485, marbella pasó a formar parte de la corona de castilla. desde entonces, la ciudad fue cambiando poco a poco.</p>\n<p>marbella en la actualidad<br />durante el siglo xx, marbella empezó a crecer mucho gracias al turismo. sus playas, su clima y sus paisajes atrajeron a visitantes de muchos países.</p>\n<p>hoy en día, marbella es una ciudad conocida internacionalmente, pero también conserva parte de su historia y sus tradiciones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6gme8c-m4oswvrdt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>monumentos y lugares de interes </pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>monumentos y lugares de interes </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6gme8c-m4oswvrdt</odePageId>
+      <odeBlockId>block-mx6gmgjy-mpkabmpp8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gme8c-m4oswvrdt</odePageId>
+          <odeBlockId>block-mx6gmgjy-mpkabmpp8</odeBlockId>
+          <odeIdeviceId>idevice-1796236145996-dahnz5j1u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>el casco antiguo<br />el casco antiguo de marbella es una de las zonas más bonitas de la ciudad. tiene calles estrechas, casas blancas y plazas con mucho encanto.</p>
+<p>es un lugar donde se puede pasear y conocer cómo era marbella hace muchos años.</p>
+<p>la plaza de los naranjos<br />la plaza de los naranjos es uno de los lugares más conocidos del casco antiguo. tiene naranjos, terrazas y edificios históricos.</p>
+<p>es un sitio muy visitado por los turistas y también por las personas que viven en marbella.</p>
+<p>la iglesia de la encarnación<br />la iglesia de la encarnación es uno de los edificios religiosos más importantes de marbella. se encuentra en el centro histórico y destaca por su tamaño y su fachada.</p>
+<p>puerto banús<br />puerto banús es uno de los lugares más famosos de marbella. es un puerto deportivo donde hay barcos, tiendas y restaurantes.</p>
+<p>muchas personas lo visitan para pasear y disfrutar del ambiente junto al mar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796236145996-dahnz5j1u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>el casco antiguo<br />el casco antiguo de marbella es una de las zonas más bonitas de la ciudad. tiene calles estrechas, casas blancas y plazas con mucho encanto.</p>\n<p>es un lugar donde se puede pasear y conocer cómo era marbella hace muchos años.</p>\n<p>la plaza de los naranjos<br />la plaza de los naranjos es uno de los lugares más conocidos del casco antiguo. tiene naranjos, terrazas y edificios históricos.</p>\n<p>es un sitio muy visitado por los turistas y también por las personas que viven en marbella.</p>\n<p>la iglesia de la encarnación<br />la iglesia de la encarnación es uno de los edificios religiosos más importantes de marbella. se encuentra en el centro histórico y destaca por su tamaño y su fachada.</p>\n<p>puerto banús<br />puerto banús es uno de los lugares más famosos de marbella. es un puerto deportivo donde hay barcos, tiendas y restaurantes.</p>\n<p>muchas personas lo visitan para pasear y disfrutar del ambiente junto al mar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6gofr5-vnk6tw6j7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>playas y naturaleza de marbella</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>playas y naturaleza de marbella</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6gofr5-vnk6tw6j7</odePageId>
+      <odeBlockId>block-mx6gohpr-se46vbaz3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gofr5-vnk6tw6j7</odePageId>
+          <odeBlockId>block-mx6gohpr-se46vbaz3</odeBlockId>
+          <odeIdeviceId>idevice-1796236240815-e9zk38jgl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>las playas de marbella<br />marbella tiene muchas playas junto al mar mediterráneo. son uno de los lugares más visitados de la ciudad, sobre todo durante el verano.</p>
+<p>algunas de sus playas más conocidas son la playa de la fontanilla, la playa de cabopino y la playa de nagüeles.</p>
+<p>en ellas se puede pasear, bañarse y disfrutar del paisaje.</p>
+<p>la sierra blanca<br />marbella no solo tiene playas, también tiene montañas. la sierra blanca se encuentra cerca de la ciudad y forma parte de su paisaje.</p>
+<p>desde algunas zonas se pueden ver las montañas y el mar al mismo tiempo.</p>
+<p>la importancia de la naturaleza<br />los espacios naturales son importantes para marbella porque ayudan a conservar el paisaje y ofrecen lugares para pasear y hacer actividades al aire libre.</p>
+<p>por eso es importante cuidar las playas, no tirar basura y respetar los animales y las plantas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796236240815-e9zk38jgl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>las playas de marbella<br />marbella tiene muchas playas junto al mar mediterráneo. son uno de los lugares más visitados de la ciudad, sobre todo durante el verano.</p>\n<p>algunas de sus playas más conocidas son la playa de la fontanilla, la playa de cabopino y la playa de nagüeles.</p>\n<p>en ellas se puede pasear, bañarse y disfrutar del paisaje.</p>\n<p>la sierra blanca<br />marbella no solo tiene playas, también tiene montañas. la sierra blanca se encuentra cerca de la ciudad y forma parte de su paisaje.</p>\n<p>desde algunas zonas se pueden ver las montañas y el mar al mismo tiempo.</p>\n<p>la importancia de la naturaleza<br />los espacios naturales son importantes para marbella porque ayudan a conservar el paisaje y ofrecen lugares para pasear y hacer actividades al aire libre.</p>\n<p>por eso es importante cuidar las playas, no tirar basura y respetar los animales y las plantas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6gpdfs-7c50jbxci</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>gastronomia de marbella </pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>gastronomia de marbella </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6gpdfs-7c50jbxci</odePageId>
+      <odeBlockId>block-mx6gpf11-hdtvikej9</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gpdfs-7c50jbxci</odePageId>
+          <odeBlockId>block-mx6gpf11-hdtvikej9</odeBlockId>
+          <odeIdeviceId>idevice-1796236283988-j28r2ys3p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>la comida típica de marbella<br />la gastronomía de marbella está muy relacionada con la cocina andaluza y los productos del mar. muchos de sus platos llevan pescado, aceite de oliva y verduras.</p>
+<p>algunos de los platos más conocidos son los espetos de sardinas, el pescaito frito y el gazpacho.</p>
+<p>los espetos de sardinas<br />los espetos son uno de los platos más famosos de la costa de málaga. consisten en sardinas que se preparan a la brasa, normalmente cerca de la playa.</p>
+<p>es una comida muy típica del verano y se suele disfrutar junto al mar.</p>
+<p>el gazpacho y el ajoblanco<br />el gazpacho es una sopa fría hecha con tomate, pepino, pimiento, aceite de oliva y otros ingredientes.</p>
+<p>el ajoblanco es otra sopa fría típica de málaga. se prepara con almendras, ajo, pan, aceite de oliva y agua.</p>
+<p>la importancia de la gastronomía<br />la comida es una parte importante de la cultura de marbella. muchos visitantes prueban estos platos para conocer mejor las tradiciones de la zona.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796236283988-j28r2ys3p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>la comida típica de marbella<br />la gastronomía de marbella está muy relacionada con la cocina andaluza y los productos del mar. muchos de sus platos llevan pescado, aceite de oliva y verduras.</p>\n<p>algunos de los platos más conocidos son los espetos de sardinas, el pescaito frito y el gazpacho.</p>\n<p>los espetos de sardinas<br />los espetos son uno de los platos más famosos de la costa de málaga. consisten en sardinas que se preparan a la brasa, normalmente cerca de la playa.</p>\n<p>es una comida muy típica del verano y se suele disfrutar junto al mar.</p>\n<p>el gazpacho y el ajoblanco<br />el gazpacho es una sopa fría hecha con tomate, pepino, pimiento, aceite de oliva y otros ingredientes.</p>\n<p>el ajoblanco es otra sopa fría típica de málaga. se prepara con almendras, ajo, pan, aceite de oliva y agua.</p>\n<p>la importancia de la gastronomía<br />la comida es una parte importante de la cultura de marbella. muchos visitantes prueban estos platos para conocer mejor las tradiciones de la zona.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6gqlgd-gmq0n39er</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>curiosidades de marbella</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>curiosidades de marbella</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6gqlgd-gmq0n39er</odePageId>
+      <odeBlockId>block-mx6gqnby-qiexf8704</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gqlgd-gmq0n39er</odePageId>
+          <odeBlockId>block-mx6gqnby-qiexf8704</odeBlockId>
+          <odeIdeviceId>idevice-1796236341405-059pz3lwc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>una ciudad entre el mar y la montaña<br />marbella tiene un paisaje muy especial porque se encuentra entre el mar mediterráneo y la sierra blanca. desde algunos lugares se pueden ver las montañas y el mar al mismo tiempo.</p>
+<p>el casco antiguo<br />el casco antiguo de marbella tiene calles estrechas y casas blancas. es una de las zonas más visitadas por los turistas y conserva parte de la historia de la ciudad.</p>
+<p>un destino internacional<br />marbella es conocida en muchos países por sus playas, su clima y sus lugares turísticos. cada año recibe visitantes de diferentes partes del mundo.</p>
+<p>puerto banús<br />puerto banús es uno de los lugares más famosos de marbella. además de ser un puerto deportivo, es conocido por sus tiendas, restaurantes y barcos.</p>
+<p>el clima<br />marbella tiene un clima mediterráneo, con veranos calurosos e inviernos suaves. por eso muchas personas la visitan durante todo el año.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796236341405-059pz3lwc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>una ciudad entre el mar y la montaña<br />marbella tiene un paisaje muy especial porque se encuentra entre el mar mediterráneo y la sierra blanca. desde algunos lugares se pueden ver las montañas y el mar al mismo tiempo.</p>\n<p>el casco antiguo<br />el casco antiguo de marbella tiene calles estrechas y casas blancas. es una de las zonas más visitadas por los turistas y conserva parte de la historia de la ciudad.</p>\n<p>un destino internacional<br />marbella es conocida en muchos países por sus playas, su clima y sus lugares turísticos. cada año recibe visitantes de diferentes partes del mundo.</p>\n<p>puerto banús<br />puerto banús es uno de los lugares más famosos de marbella. además de ser un puerto deportivo, es conocido por sus tiendas, restaurantes y barcos.</p>\n<p>el clima<br />marbella tiene un clima mediterráneo, con veranos calurosos e inviernos suaves. por eso muchas personas la visitan durante todo el año.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx6gsmdw-ctagegwyj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>el desafío: cuestionario final</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>el desafío: cuestionario final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx6gsmdw-ctagegwyj</odePageId>
+      <odeBlockId>block-mx6gtws7-820tntwhp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gsmdw-ctagegwyj</odePageId>
+          <odeBlockId>block-mx6gtws7-820tntwhp</odeBlockId>
+          <odeIdeviceId>idevice-1796236493620-7zcosvejz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿cuánto sabes sobre marbella?<br />ahora que ya conoces un poco más sobre marbella, vamos a comprobar lo que has aprendido.</p>
+<p>responde a estas preguntas y descubre cuánto sabes sobre esta ciudad.</p>
+<p>¡mucha suerte!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796236493620-7zcosvejz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿cuánto sabes sobre marbella?<br />ahora que ya conoces un poco más sobre marbella, vamos a comprobar lo que has aprendido.</p>\n<p>responde a estas preguntas y descubre cuánto sabes sobre esta ciudad.</p>\n<p>¡mucha suerte!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx6gsmdw-ctagegwyj</odePageId>
+      <odeBlockId>block-mx6guvm5-u9988o7fv</odeBlockId>
+      <blockName>Cuestionario adaptativo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx6gsmdw-ctagegwyj</odePageId>
+          <odeBlockId>block-mx6guvm5-u9988o7fv</odeBlockId>
+          <odeIdeviceId>idevice-1796236538764-j17fsx1ph</odeIdeviceId>
+          <odeIdeviceTypeName>adaptative-quiz</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-adaptative-quiz-template">
+    
+            <div class="game-evaluation-ids js-hidden" data-id="idevice-1796236538764-j17fsx1ph" data-evaluationb="false" data-evaluationid="aae48310-2f7a-4f2f-b275-f6a171e9a4e0"></div>
+            <div id="adaptativeQuizRoot-idevice-1796236538764-j17fsx1ph" class="adaptative-quiz-IDevice" data-id="idevice-1796236538764-j17fsx1ph">
+                <div class="adaptative-quiz-instructions"><p>Elige la respuesta correcta para cada pregunta. Para subir al siguiente nivel debes responder correctamente dos preguntas seguidas. Si fallas dos seguidas, bajarás al nivel anterior.</p></div>
+                
+            <div class="ADAPTATIVEQUIZ-MainContainer" id="adaptativeQuizMainContainer-idevice-1796236538764-j17fsx1ph" style="display:none">
+                <div class="ADAPTATIVEQUIZ-GameContainer" id="adaptativeQuizGameContainer-idevice-1796236538764-j17fsx1ph">
+                    <div class="ADAPTATIVEQUIZ-ScoreBoard" id="adaptativeQuizScoreBoard-idevice-1796236538764-j17fsx1ph">
+                        <span class="ADAPTATIVEQUIZ-ScoreLabel">Pregunta: <strong id="adaptativeQuizRound-idevice-1796236538764-j17fsx1ph">0 / 0</strong></span>
+                        <span class="ADAPTATIVEQUIZ-ScoreLabel">Nivel: <strong class="ADAPTATIVEQUIZ-LevelValue" id="adaptativeQuizLevel-idevice-1796236538764-j17fsx1ph">—</strong></span>
+                        <span class="ADAPTATIVEQUIZ-ScoreLabel">Aciertos: <strong id="adaptativeQuizHits-idevice-1796236538764-j17fsx1ph">0</strong></span>
+                        <span class="ADAPTATIVEQUIZ-ScoreLabel">Errores: <strong id="adaptativeQuizErrors-idevice-1796236538764-j17fsx1ph">0</strong></span>
+                        <span class="ADAPTATIVEQUIZ-ScoreLabel">Puntuación: <strong id="adaptativeQuizScore-idevice-1796236538764-j17fsx1ph">0</strong></span>
+                        <span class="ADAPTATIVEQUIZ-ScoreLabel ADAPTATIVEQUIZ-TimeBox" id="adaptativeQuizTimeBox-idevice-1796236538764-j17fsx1ph" style="display:none">
+                            <strong><span class="sr-av">Hora:</span></strong>
+                            <span id="adaptativeQuizTime-idevice-1796236538764-j17fsx1ph" class="ADAPTATIVEQUIZ-Time">00:00</span>
+                        </span>
+                    </div>
+                    <div class="ADAPTATIVEQUIZ-ShowClue" id="adaptativeQuizShowClue-idevice-1796236538764-j17fsx1ph" style="display:none" aria-live="polite">
+                        <span class="sr-av">Información:</span>
+                        <p class="ADAPTATIVEQUIZ-ShowClueText" id="adaptativeQuizShowClueText-idevice-1796236538764-j17fsx1ph"></p>
+                    </div>
+                    <div class="ADAPTATIVEQUIZ-StartGameDiv" id="adaptativeQuizStartGameDiv-idevice-1796236538764-j17fsx1ph" style="display:none">
+                        <p class="ADAPTATIVEQUIZ-Ready">¿Preparado?</p>
+                        <button type="button" class="ADAPTATIVEQUIZ-BtnStart" id="adaptativeQuizBtnStart-idevice-1796236538764-j17fsx1ph">Inicio</button>
+                    </div>
+                    <div class="ADAPTATIVEQUIZ-QuestionContainer" id="adaptativeQuizQuestionContainer-idevice-1796236538764-j17fsx1ph"></div>
+                    <div class="ADAPTATIVEQUIZ-ButtonsContainer" id="adaptativeQuizButtonsContainer-idevice-1796236538764-j17fsx1ph">
+                        <button type="button" class="ADAPTATIVEQUIZ-BtnCheck" id="adaptativeQuizBtnCheck-idevice-1796236538764-j17fsx1ph">Comprobar</button>
+                        <button type="button" class="ADAPTATIVEQUIZ-BtnNewGame" id="adaptativeQuizBtnNewGame-idevice-1796236538764-j17fsx1ph" style="display:none">Jugar otra vez</button>
+                    </div>
+                    <div class="ADAPTATIVEQUIZ-Report" id="adaptativeQuizReport-idevice-1796236538764-j17fsx1ph" style="display:none" aria-live="polite"></div>
+                    <div class="ADAPTATIVEQUIZ-Cubierta" id="adaptativeQuizCubierta-idevice-1796236538764-j17fsx1ph" style="display:none">
+                        <div class="ADAPTATIVEQUIZ-CodeAccessDiv" id="adaptativeQuizCodeAccessDiv-idevice-1796236538764-j17fsx1ph" style="display:none">
+                            <div class="ADAPTATIVEQUIZ-MessageCodeAccess" id="adaptativeQuizMessageCodeAccess-idevice-1796236538764-j17fsx1ph"></div>
+                            <div class="ADAPTATIVEQUIZ-DataCodeAccessE">
+                                <label class="sr-av" for="adaptativeQuizCodeAccessInput-idevice-1796236538764-j17fsx1ph">Access code:</label>
+                                <input type="text" class="ADAPTATIVEQUIZ-CodeAccessInput form-control" id="adaptativeQuizCodeAccessInput-idevice-1796236538764-j17fsx1ph" placeholder="Access code" />
+                                <a href="#" id="adaptativeQuizCodeAccessButton-idevice-1796236538764-j17fsx1ph" title="Submit">
+                                    <strong class="sr-av">Submit</strong>
+                                    <img class="ADAPTATIVEQUIZ-IconSubmit" alt="" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+        
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1796236538764-j17fsx1ph","ideviceId":"idevice-1796236538764-j17fsx1ph","typeGame":"Adaptative Quiz","version":2,"eXeFormInstructions":"<p>Elige la respuesta correcta para cada pregunta. Para subir al siguiente nivel debes responder correctamente dos preguntas seguidas. Si fallas dos seguidas, bajarás al nivel anterior.</p>","eXeIdeviceTextAfter":"","questionsGame":[{"type":0,"typeSelect":0,"url":"","author":"","alt":"","audio":"","question":"¿en qué provincia se encuentra marbella?","numberOptions":4,"options":[{"text":"cádiz ","audio":""},{"text":"málaga ","audio":""},{"text":"granada ","audio":""},{"text":"jaén","audio":""},{"text":"","audio":""},{"text":"","audio":""}],"solutionMulti":[1],"solutionOrder":[],"solutionWord":"","solutionWordAudio":"","percentageShow":35,"difficulty":2,"msgHit":"","msgHitAudio":"","msgError":"","msgErrorAudio":""},{"type":0,"typeSelect":0,"url":"","author":"","alt":"","audio":"","question":"¿qué mar baña las costas de marbella?","numberOptions":4,"options":[{"text":"mediterráneo","audio":""},{"text":"adriático","audio":""},{"text":"cantábrico","audio":""},{"text":"negro","audio":""},{"text":"","audio":""},{"text":"","audio":""}],"solutionMulti":[0],"solutionOrder":[],"solutionWord":"","solutionWordAudio":"","percentageShow":35,"difficulty":2,"msgHit":"","msgHitAudio":"","msgError":"","msgErrorAudio":""},{"type":0,"typeSelect":0,"url":"","author":"","alt":"","audio":"","question":"¿cómo se llama la plaza más conocida del casco antiguo?","numberOptions":4,"options":[{"text":"plaza de españa","audio":""},{"text":"plaza de la constitución ","audio":""},{"text":"plaza de los naranjos","audio":""},{"text":"plaza mayor","audio":""},{"text":"","audio":""},{"text":"","audio":""}],"solutionMulti":[2],"solutionOrder":[],"solutionWord":"","solutionWordAudio":"","percentageShow":35,"difficulty":3,"msgHit":"","msgHitAudio":"","msgError":"","msgErrorAudio":""},{"type":0,"typeSelect":0,"url":"","author":"","alt":"","audio":"","question":"¿qué plato típico de málaga se prepara con sardinas a la brasa?","numberOptions":4,"options":[{"text":"gazpacho","audio":""},{"text":"ajoblanco","audio":""},{"text":"tortillón de patatas","audio":""},{"text":"espetos de sardinas","audio":""},{"text":"","audio":""},{"text":"","audio":""}],"solutionMulti":[3],"solutionOrder":[],"solutionWord":"","solutionWordAudio":"","percentageShow":35,"difficulty":1,"msgHit":"","msgHitAudio":"","msgError":"","msgErrorAudio":""},{"type":0,"typeSelect":0,"url":"","author":"","alt":"","audio":"","question":"¿qué conjunto montañoso se encuentra cerca de marbella? ","numberOptions":4,"options":[{"text":"sierra morena ","audio":""},{"text":"sierra nevada","audio":""},{"text":"sierra blanca ","audio":""},{"text":"sierra de cazorla","audio":""},{"text":"","audio":""},{"text":"","audio":""}],"solutionMulti":[2],"solutionOrder":[],"solutionWord":"","solutionWordAudio":"","percentageShow":35,"difficulty":1,"msgHit":"","msgHitAudio":"","msgError":"","msgErrorAudio":""},{"type":0,"typeSelect":0,"url":"","author":"","alt":"","audio":"","question":"si pudieras viajar al pasado y visitar marbella durante la época musulmana, ¿qué elemento histórico podrías encontrar en el casco antiguo?","numberOptions":4,"options":[{"text":"un castillo medieval de estilo gótico","audio":""},{"text":"restos de antiguas murallas","audio":""},{"text":"un anfiteatro romano en pleno centro","audio":""},{"text":"un puerto antiguo","audio":""},{"text":"","audio":""},{"text":"","audio":""}],"solutionMulti":[1],"solutionOrder":[],"solutionWord":"","solutionWordAudio":"","percentageShow":35,"difficulty":3,"msgHit":"","msgHitAudio":"","msgError":"","msgErrorAudio":""}],"numRound":6,"time":0,"shuffle":true,"caseSensitive":false,"accentSensitive":false,"showSolution":true,"timeShowSolution":3,"customMessages":false,"numLevels":3,"initialLevel":2,"levelNames":["Fácil","Medio","Difícil"],"minQuestionsShown":5,"evaluation":false,"evaluationID":"aae48310-2f7a-4f2f-b275-f6a171e9a4e0","passScoreMode":"global","passScoreCustom":5,"itinerary":{"showClue":false,"clueGame":"","percentageClue":40,"showCodeAccess":false,"codeAccess":"","messageCodeAccess":""},"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"msgs":{"msgReady":"¿Preparado?","msgStartGame":"Pulsa aquí para jugar","msgCheck":"Comprobar","msgSelectOption":"Haz clic en una opción para elegir tu respuesta.","msgNext":"Siguiente pregunta","msgPlayAgain":"Jugar otra vez","msgHits":"Aciertos","msgErrors":"Errores","msgScore":"Puntuación","msgLevel":"Nivel","msgMaxLevel":"Nivel más alto alcanzado","msgAnswered":"Contestadas","msgGameOver":"¡Fin de la partida!","msgSuccesses":"¡Correcto! | ¡Excelente! | ¡Genial! | ¡Muy bien! | ¡Perfecto!","msgFailures":"¡No era eso! | ¡Incorrecto! | ¡No es correcto! | ¡Lo sentimos! | ¡Error!","msgQuestion":"Pregunta","msgDifficulty":"Dificultad","msgLevelEasy":"Fácil","msgLevelMedium":"Medio","msgLevelHard":"Difícil","msgLevelExpert":"Experto","msgLevelMaster":"Maestro","msgLevelUp":"¡Subes de nivel!","msgLevelDown":"Bajas de nivel","msgReportTitle":"Informe final","msgReportHigh":"Excelente. Dominas los contenidos de mayor nivel.","msgReportMedium":"Bien hecho. Has alcanzado el nivel intermedio.","msgReportLow":"Necesitas un poco más de práctica. Repasa los contenidos básicos.","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgInformation":"Información","msgYouScore":"Su puntuación","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgYouLastScore":"La última puntuación guardada es","msgActityComply":"Ya ha realizado esta actividad.","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgPassScore":"Puntuación mínima necesaria para aprobar esta actividad: %s","msgTypeGame":"Cuestionario adaptativo","msgCorrect":"Correcto","msgIncorrect":"Incorrecto","msgPlayAudio":"Reproducir audio","msgPauseAudio":"Pausar audio","msgImageAlt":"Ilustración","msgTime":"Hora","msgStart":"Inicio","msgTimeUp":"¡Se acabó el tiempo!"}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
